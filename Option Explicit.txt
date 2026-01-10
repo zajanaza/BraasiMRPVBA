@@ -1,0 +1,58 @@
+Option Explicit
+
+Sub CopyMaterialList()
+    Dim wsSource As Worksheet
+    Dim wsTarget As Worksheet
+    Dim lastRow As Long
+    Dim i As Long
+    Dim rowTarget As Long
+    
+    ' Nastavení list?
+    Set wsSource = ThisWorkbook.Sheets("material_list")
+    Set wsTarget = ThisWorkbook.Sheets("planner")
+    
+    wsTarget.Range("A508:G3505").ClearContents
+    
+    ' Zjišt?ní posledního ?ádku v material_list
+    lastRow = wsSource.Cells(wsSource.Rows.count, "A").End(xlUp).Row
+    
+    ' Za?átek kopírování do planner od ?ádku 508
+    rowTarget = 508
+    
+    ' Prochází ?ádky a kopíruje (v tomto p?ípad? pouze ?ádek 2)
+    For i = 2 To lastRow
+        ' Kopíruje hodnotu ze sloupce A
+        wsTarget.Cells(rowTarget, 1).value = wsSource.Cells(i, 1).value
+        wsTarget.Cells(rowTarget, 2).value = wsSource.Cells(i, 2).value
+        wsTarget.Cells(rowTarget, 4).value = wsSource.Cells(i, 4).value
+        wsTarget.Cells(rowTarget, 5).value = 6
+        ' Vloží vzorec do bu?ky F na ?ádku rowTarget
+        wsTarget.Cells(rowTarget, 6).Formula = "=IF($C$4="""",SUMIF(stock_on_hand!A:A,planner!A" & rowTarget & ",stock_on_hand!C:C),SUMIFS(stock_on_hand!C:C,stock_on_hand!A:A,planner!A" & rowTarget & ",stock_on_hand!E:E,$C$4))"
+        wsTarget.Cells(rowTarget, 7).value = wsSource.Cells(i, 3).value
+        ' Skok o dva ?ádky dol?
+        rowTarget = rowTarget + 3
+    Next i
+End Sub
+
+
+Sub CopyProductList()
+    Dim wsSource As Worksheet
+    Dim wsTarget As Worksheet
+    Dim lastRow As Long
+    Dim i As Long
+    Dim columnTarget As Long
+    
+      
+    ' Nastavení list?
+    Set wsSource = ThisWorkbook.Sheets("product_list")
+    Set wsTarget = ThisWorkbook.Sheets("planner")
+    
+    wsTarget.Range("I507:SO507").ClearContents
+       
+    ' Zjišt?ní posledního ?ádku v material_list
+    lastRow = wsSource.Cells(wsSource.Rows.count, "A").End(xlUp).Row
+    
+    wsSource.Range("A2:A" & lastRow & "").Copy
+    wsTarget.Range("I507").PasteSpecial Paste:=xlPasteValues, Transpose:=True
+    
+End Sub
