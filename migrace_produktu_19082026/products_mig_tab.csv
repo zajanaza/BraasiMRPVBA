@@ -1,0 +1,476 @@
+product_code_OLD;product_name;subcom_code_OLD;product_code_NEW;subcom_code_NEW;;
+ACSR000053;bederák winqs;ACSR;ACCO000001;ACCO;"UPDATE products SET product_code = 'ACCO000001' WHERE product_code = 'ACSR000053';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000001';"
+ACSR000071;Handlebar bag black Papelote;ACSR;ACCO000002;ACCO;"UPDATE products SET product_code = 'ACCO000002' WHERE product_code = 'ACSR000071';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000002';"
+ACSR000072;Handlebar bag lila Papelote;ACSR;ACCO000003;ACCO;"UPDATE products SET product_code = 'ACCO000003' WHERE product_code = 'ACSR000072';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000003';"
+ACSR000073;Handlebar bag okrová Papelote;ACSR;ACCO000004;ACCO;"UPDATE products SET product_code = 'ACCO000004' WHERE product_code = 'ACSR000073';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000004';"
+ACSR000088;Crossbody Make;ACSR;ACCO000005;ACCO;"UPDATE products SET product_code = 'ACCO000005' WHERE product_code = 'ACSR000088';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000005';"
+ACSR000089;crossbody Make black;ACSR;ACCO000006;ACCO;"UPDATE products SET product_code = 'ACCO000006' WHERE product_code = 'ACSR000089';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000006';"
+ACSR000090;crossbody black Pride;ACSR;ACCO000007;ACCO;"UPDATE products SET product_code = 'ACCO000007' WHERE product_code = 'ACSR000090';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000007';"
+ACSR000132;Flip Folio Logitech;ACSR;ACCO000008;ACCO;"UPDATE products SET product_code = 'ACCO000008' WHERE product_code = 'ACSR000132';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000008';"
+ACSR000134;Cosmetic bag men khaki Bat;ACSR;ACCO000009;ACCO;"UPDATE products SET product_code = 'ACCO000009' WHERE product_code = 'ACSR000134';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000009';"
+ACSR000142;crossbody khaki google;ACSR;ACCO000010;ACCO;"UPDATE products SET product_code = 'ACCO000010' WHERE product_code = 'ACSR000142';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000010';"
+ACSR000143;crossbody black google;ACSR;ACCO000011;ACCO;"UPDATE products SET product_code = 'ACCO000011' WHERE product_code = 'ACSR000143';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000011';"
+ACSR000149;Tyvek Cosmetic S Havel;ACSR;ACCO000012;ACCO;"UPDATE products SET product_code = 'ACCO000012' WHERE product_code = 'ACSR000149';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000012';"
+ACSR000150;Flip Folio tyvek Havel;ACSR;ACCO000013;ACCO;"UPDATE products SET product_code = 'ACCO000013' WHERE product_code = 'ACSR000150';";"UPDATE products SET subcom_code = 'ACCO' WHERE product_code = 'ACCO000013';"
+ACSR000028;Tyvek Cosmetic cube;ACSR;ACTK000001;ACTK;"UPDATE products SET product_code = 'ACTK000001' WHERE product_code = 'ACSR000028';";"UPDATE products SET subcom_code = 'ACTK' WHERE product_code = 'ACTK000001';"
+ACSR000029;Tyvek Cosmetic S;ACSR;ACTK000002;ACTK;"UPDATE products SET product_code = 'ACTK000002' WHERE product_code = 'ACSR000029';";"UPDATE products SET subcom_code = 'ACTK' WHERE product_code = 'ACTK000002';"
+ACSR000030;Tyvek Cosmetic M;ACSR;ACTK000003;ACTK;"UPDATE products SET product_code = 'ACTK000003' WHERE product_code = 'ACSR000030';";"UPDATE products SET subcom_code = 'ACTK' WHERE product_code = 'ACTK000003';"
+ACSR000031;Tyvek Cosmetic L;ACSR;ACTK000004;ACTK;"UPDATE products SET product_code = 'ACTK000004' WHERE product_code = 'ACSR000031';";"UPDATE products SET subcom_code = 'ACTK' WHERE product_code = 'ACTK000004';"
+ACSR000032;Sacoche tyvek;ACSR;ACTK000005;ACTK;"UPDATE products SET product_code = 'ACTK000005' WHERE product_code = 'ACSR000032';";"UPDATE products SET subcom_code = 'ACTK' WHERE product_code = 'ACTK000005';"
+ACSR000033;Tyvek Snackbag;ACSR;ACTK000006;ACTK;"UPDATE products SET product_code = 'ACTK000006' WHERE product_code = 'ACSR000033';";"UPDATE products SET subcom_code = 'ACTK' WHERE product_code = 'ACTK000006';"
+ACSR000051;Tyvek Cosmetic XS;ACSR;ACTK000007;ACTK;"UPDATE products SET product_code = 'ACTK000007' WHERE product_code = 'ACSR000051';";"UPDATE products SET subcom_code = 'ACTK' WHERE product_code = 'ACTK000007';"
+ACSR000097;Sling x-pac UX10;ACSR;ACUX000001;ACUX;"UPDATE products SET product_code = 'ACUX000001' WHERE product_code = 'ACSR000097';";"UPDATE products SET subcom_code = 'ACUX' WHERE product_code = 'ACUX000001';"
+ACSR000099;Tote x-pac UX10;ACSR;ACUX000002;ACUX;"UPDATE products SET product_code = 'ACUX000002' WHERE product_code = 'ACSR000099';";"UPDATE products SET subcom_code = 'ACUX' WHERE product_code = 'ACUX000002';"
+ACSR000129;Cosmetic cube x-pac UX10;ACSR;ACUX000003;ACUX;"UPDATE products SET product_code = 'ACUX000003' WHERE product_code = 'ACSR000129';";"UPDATE products SET subcom_code = 'ACUX' WHERE product_code = 'ACUX000003';"
+ACSR000139;Pen X-pac UX10;ACSR;ACUX000004;ACUX;"UPDATE products SET product_code = 'ACUX000004' WHERE product_code = 'ACSR000139';";"UPDATE products SET subcom_code = 'ACUX' WHERE product_code = 'ACUX000004';"
+ACSR000152;Pluma UX 10 purple;ACSR;ACUX000005;ACUX;"UPDATE products SET product_code = 'ACUX000005' WHERE product_code = 'ACSR000152';";"UPDATE products SET subcom_code = 'ACUX' WHERE product_code = 'ACUX000005';"
+ACSR000153;Pluma UX 10 orange;ACSR;ACUX000006;ACUX;"UPDATE products SET product_code = 'ACUX000006' WHERE product_code = 'ACSR000153';";"UPDATE products SET subcom_code = 'ACUX' WHERE product_code = 'ACUX000006';"
+ACSR000154;Pluma UX 10 Black;ACSR;ACUX000007;ACUX;"UPDATE products SET product_code = 'ACUX000007' WHERE product_code = 'ACSR000154';";"UPDATE products SET subcom_code = 'ACUX' WHERE product_code = 'ACUX000007';"
+ACSR000157;Sling UX 10 Black;ACSR;ACUX000008;ACUX;"UPDATE products SET product_code = 'ACUX000008' WHERE product_code = 'ACSR000157';";"UPDATE products SET subcom_code = 'ACUX' WHERE product_code = 'ACUX000008';"
+ACSR000001;Arsenale Black X-Pac;ACSR;ACXP000001;ACXP;"UPDATE products SET product_code = 'ACXP000001' WHERE product_code = 'ACSR000001';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000001';"
+ACSR000002;Arsenale Yellow X-Pac;ACSR;ACXP000002;ACXP;"UPDATE products SET product_code = 'ACXP000002' WHERE product_code = 'ACSR000002';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000002';"
+ACSR000003;Arsenale Purple X-Pac;ACSR;ACXP000003;ACXP;"UPDATE products SET product_code = 'ACXP000003' WHERE product_code = 'ACSR000003';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000003';"
+ACSR000004;Kpz Black X-Pac;ACSR;ACXP000004;ACXP;"UPDATE products SET product_code = 'ACXP000004' WHERE product_code = 'ACSR000004';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000004';"
+ACSR000005;Kpz Yellow X-Pac;ACSR;ACXP000005;ACXP;"UPDATE products SET product_code = 'ACXP000005' WHERE product_code = 'ACSR000005';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000005';"
+ACSR000006;Kpz Purple X-Pac;ACSR;ACXP000006;ACXP;"UPDATE products SET product_code = 'ACXP000006' WHERE product_code = 'ACSR000006';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000006';"
+ACSR000036;Sacoche x-pac black;ACSR;ACXP000007;ACXP;"UPDATE products SET product_code = 'ACXP000007' WHERE product_code = 'ACSR000036';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000007';"
+ACSR000037;Sacoche x-pac yellow;ACSR;ACXP000008;ACXP;"UPDATE products SET product_code = 'ACXP000008' WHERE product_code = 'ACSR000037';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000008';"
+ACSR000038;Sacoche x-pac purple;ACSR;ACXP000009;ACXP;"UPDATE products SET product_code = 'ACXP000009' WHERE product_code = 'ACSR000038';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000009';"
+ACSR000039;Handlebar bag x-pac black;ACSR;ACXP000010;ACXP;"UPDATE products SET product_code = 'ACXP000010' WHERE product_code = 'ACSR000039';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000010';"
+ACSR000040;Handlebar bag x-pac yellow;ACSR;ACXP000011;ACXP;"UPDATE products SET product_code = 'ACXP000011' WHERE product_code = 'ACSR000040';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000011';"
+ACSR000041;Handlebar bag x-pac purple;ACSR;ACXP000012;ACXP;"UPDATE products SET product_code = 'ACXP000012' WHERE product_code = 'ACSR000041';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000012';"
+ACSR000045;Crossbody X-Pac black;ACSR;ACXP000013;ACXP;"UPDATE products SET product_code = 'ACXP000013' WHERE product_code = 'ACSR000045';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000013';"
+ACSR000046;Crossbody X-Pac yellow;ACSR;ACXP000014;ACXP;"UPDATE products SET product_code = 'ACXP000014' WHERE product_code = 'ACSR000046';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000014';"
+ACSR000047;Crossbody X-Pac purple;ACSR;ACXP000015;ACXP;"UPDATE products SET product_code = 'ACXP000015' WHERE product_code = 'ACSR000047';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000015';"
+ACSR000052;Handlebar bag x-pac white;ACSR;ACXP000016;ACXP;"UPDATE products SET product_code = 'ACXP000016' WHERE product_code = 'ACSR000052';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000016';"
+ACSR000054;Notebook sleeve Black X-Pac 13'';ACSR;ACXP000017;ACXP;"UPDATE products SET product_code = 'ACXP000017' WHERE product_code = 'ACSR000054';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000017';"
+ACSR000055;Notebook sleeve Black X-Pac 13'' suchý zip;ACSR;ACXP000018;ACXP;"UPDATE products SET product_code = 'ACXP000018' WHERE product_code = 'ACSR000055';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000018';"
+ACSR000056;Notebook sleeve Yellow X-Pac 13'';ACSR;ACXP000019;ACXP;"UPDATE products SET product_code = 'ACXP000019' WHERE product_code = 'ACSR000056';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000019';"
+ACSR000057;Notebook sleeve Yellow X-Pac 13'' suchý zip;ACSR;ACXP000020;ACXP;"UPDATE products SET product_code = 'ACXP000020' WHERE product_code = 'ACSR000057';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000020';"
+ACSR000058;Notebook sleeve Purple X-Pac 13'' suchý zip;ACSR;ACXP000021;ACXP;"UPDATE products SET product_code = 'ACXP000021' WHERE product_code = 'ACSR000058';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000021';"
+ACSR000059;Notebook sleeve Black X-Pac 14'';ACSR;ACXP000022;ACXP;"UPDATE products SET product_code = 'ACXP000022' WHERE product_code = 'ACSR000059';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000022';"
+ACSR000060;Notebook sleeve Black X-Pac 14'' suchý zip;ACSR;ACXP000023;ACXP;"UPDATE products SET product_code = 'ACXP000023' WHERE product_code = 'ACSR000060';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000023';"
+ACSR000061;Notebook sleeve Yellow X-Pac 14'';ACSR;ACXP000024;ACXP;"UPDATE products SET product_code = 'ACXP000024' WHERE product_code = 'ACSR000061';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000024';"
+ACSR000062;Notebook sleeve Yellow X-Pac 14'' suchý zip;ACSR;ACXP000025;ACXP;"UPDATE products SET product_code = 'ACXP000025' WHERE product_code = 'ACSR000062';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000025';"
+ACSR000063;Notebook sleeve Purple X-Pac 14'';ACSR;ACXP000026;ACXP;"UPDATE products SET product_code = 'ACXP000026' WHERE product_code = 'ACSR000063';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000026';"
+ACSR000064;Notebook sleeve Purple X-Pac 14'' suchý zip;ACSR;ACXP000027;ACXP;"UPDATE products SET product_code = 'ACXP000027' WHERE product_code = 'ACSR000064';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000027';"
+ACSR000065;Notebook sleeve Black X-Pac 16'';ACSR;ACXP000028;ACXP;"UPDATE products SET product_code = 'ACXP000028' WHERE product_code = 'ACSR000065';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000028';"
+ACSR000067;Frame Bag Black X-Pac;ACSR;ACXP000029;ACXP;"UPDATE products SET product_code = 'ACXP000029' WHERE product_code = 'ACSR000067';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000029';"
+ACSR000068;Bike Roller Black X-Pac;ACSR;ACXP000030;ACXP;"UPDATE products SET product_code = 'ACXP000030' WHERE product_code = 'ACSR000068';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000030';"
+ACSR000074;Sacoche x-pac Lila Papelote;ACSR;ACXP000031;ACXP;"UPDATE products SET product_code = 'ACXP000031' WHERE product_code = 'ACSR000074';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000031';"
+ACSR000075;Sacoche x-pac okrová Papelote;ACSR;ACXP000032;ACXP;"UPDATE products SET product_code = 'ACXP000032' WHERE product_code = 'ACSR000075';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000032';"
+ACSR000080;Frame Bag Yellow X-Pac;ACSR;ACXP000033;ACXP;"UPDATE products SET product_code = 'ACXP000033' WHERE product_code = 'ACSR000080';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000033';"
+ACSR000081;Bike Roller Yellow X-Pac;ACSR;ACXP000034;ACXP;"UPDATE products SET product_code = 'ACXP000034' WHERE product_code = 'ACSR000081';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000034';"
+ACSR000082;Bike Roller Purple X-Pac;ACSR;ACXP000035;ACXP;"UPDATE products SET product_code = 'ACXP000035' WHERE product_code = 'ACSR000082';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000035';"
+ACSR000085;Handlebar bag x-pac Lila;ACSR;ACXP000036;ACXP;"UPDATE products SET product_code = 'ACXP000036' WHERE product_code = 'ACSR000085';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000036';"
+ACSR000086;Handlebar bag x-pac Plum;ACSR;ACXP000037;ACXP;"UPDATE products SET product_code = 'ACXP000037' WHERE product_code = 'ACSR000086';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000037';"
+ACSR000087;Handlebar bag x-pac Limetková;ACSR;ACXP000038;ACXP;"UPDATE products SET product_code = 'ACXP000038' WHERE product_code = 'ACSR000087';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000038';"
+ACSR000091;Notebook sleeve Purple X-Pac 13';ACSR;ACXP000039;ACXP;"UPDATE products SET product_code = 'ACXP000039' WHERE product_code = 'ACSR000091';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000039';"
+ACSR000100;Sling x-pac okrová;ACSR;ACXP000040;ACXP;"UPDATE products SET product_code = 'ACXP000040' WHERE product_code = 'ACSR000100';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000040';"
+ACSR000101;Sling x-pac lila;ACSR;ACXP000041;ACXP;"UPDATE products SET product_code = 'ACXP000041' WHERE product_code = 'ACSR000101';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000041';"
+ACSR000102;Sling x-pac plum;ACSR;ACXP000042;ACXP;"UPDATE products SET product_code = 'ACXP000042' WHERE product_code = 'ACSR000102';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000042';"
+ACSR000103;Sling x-pac black;ACSR;ACXP000043;ACXP;"UPDATE products SET product_code = 'ACXP000043' WHERE product_code = 'ACSR000103';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000043';"
+ACSR000104;Sling x-pac khaki;ACSR;ACXP000044;ACXP;"UPDATE products SET product_code = 'ACXP000044' WHERE product_code = 'ACSR000104';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000044';"
+ACSR000105;Sling x-pac natural;ACSR;ACXP000045;ACXP;"UPDATE products SET product_code = 'ACXP000045' WHERE product_code = 'ACSR000105';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000045';"
+ACSR000106;Sling x-pac purple;ACSR;ACXP000046;ACXP;"UPDATE products SET product_code = 'ACXP000046' WHERE product_code = 'ACSR000106';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000046';"
+ACSR000107;Sling x-pac yellow;ACSR;ACXP000047;ACXP;"UPDATE products SET product_code = 'ACXP000047' WHERE product_code = 'ACSR000107';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000047';"
+ACSR000108;Sling x-pac carbon;ACSR;ACXP000048;ACXP;"UPDATE products SET product_code = 'ACXP000048' WHERE product_code = 'ACSR000108';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000048';"
+ACSR000109;Pen X-pac black;ACSR;ACXP000049;ACXP;"UPDATE products SET product_code = 'ACXP000049' WHERE product_code = 'ACSR000109';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000049';"
+ACSR000110;Pen X-pac plum;ACSR;ACXP000050;ACXP;"UPDATE products SET product_code = 'ACXP000050' WHERE product_code = 'ACSR000110';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000050';"
+ACSR000111;Pen X-pac lila;ACSR;ACXP000051;ACXP;"UPDATE products SET product_code = 'ACXP000051' WHERE product_code = 'ACSR000111';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000051';"
+ACSR000112;Pen X-pac limetková;ACSR;ACXP000052;ACXP;"UPDATE products SET product_code = 'ACXP000052' WHERE product_code = 'ACSR000112';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000052';"
+ACSR000113;Pen X-pac yellow;ACSR;ACXP000053;ACXP;"UPDATE products SET product_code = 'ACXP000053' WHERE product_code = 'ACSR000113';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000053';"
+ACSR000114;Pen X-pac purple;ACSR;ACXP000054;ACXP;"UPDATE products SET product_code = 'ACXP000054' WHERE product_code = 'ACSR000114';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000054';"
+ACSR000115;Pen X-pac carbon;ACSR;ACXP000055;ACXP;"UPDATE products SET product_code = 'ACXP000055' WHERE product_code = 'ACSR000115';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000055';"
+ACSR000117;Sling x-pac limetka;ACSR;ACXP000056;ACXP;"UPDATE products SET product_code = 'ACXP000056' WHERE product_code = 'ACSR000117';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000056';"
+ACSR000118;Cosmetic XS X-pac black;ACSR;ACXP000057;ACXP;"UPDATE products SET product_code = 'ACXP000057' WHERE product_code = 'ACSR000118';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000057';"
+ACSR000119;Cosmetic XS X-pac lila;ACSR;ACXP000058;ACXP;"UPDATE products SET product_code = 'ACXP000058' WHERE product_code = 'ACSR000119';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000058';"
+ACSR000120;Cosmetic XS X-pac limetková;ACSR;ACXP000059;ACXP;"UPDATE products SET product_code = 'ACXP000059' WHERE product_code = 'ACSR000120';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000059';"
+ACSR000121;Cosmetic XS X-pac yellow;ACSR;ACXP000060;ACXP;"UPDATE products SET product_code = 'ACXP000060' WHERE product_code = 'ACSR000121';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000060';"
+ACSR000122;Cosmetic XS X-pac purple;ACSR;ACXP000061;ACXP;"UPDATE products SET product_code = 'ACXP000061' WHERE product_code = 'ACSR000122';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000061';"
+ACSR000123;Cosmetic XS X-pac carbon;ACSR;ACXP000062;ACXP;"UPDATE products SET product_code = 'ACXP000062' WHERE product_code = 'ACSR000123';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000062';"
+ACSR000124;Cosmetic XS X-pac UX10;ACSR;ACXP000063;ACXP;"UPDATE products SET product_code = 'ACXP000063' WHERE product_code = 'ACSR000124';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000063';"
+ACSR000125;Cosmetic XS X-pac khaki;ACSR;ACXP000064;ACXP;"UPDATE products SET product_code = 'ACXP000064' WHERE product_code = 'ACSR000125';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000064';"
+ACSR000126;Cosmetic XS X-pac natural;ACSR;ACXP000065;ACXP;"UPDATE products SET product_code = 'ACXP000065' WHERE product_code = 'ACSR000126';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000065';"
+ACSR000127;Cosmetic XS X-pac okrová;ACSR;ACXP000066;ACXP;"UPDATE products SET product_code = 'ACXP000066' WHERE product_code = 'ACSR000127';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000066';"
+ACSR000128;Cosmetic XS X-pac plum;ACSR;ACXP000067;ACXP;"UPDATE products SET product_code = 'ACXP000067' WHERE product_code = 'ACSR000128';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000067';"
+ACSR000130;Cosmetic cube x-pac carbon;ACSR;ACXP000068;ACXP;"UPDATE products SET product_code = 'ACXP000068' WHERE product_code = 'ACSR000130';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000068';"
+ACSR000131;Tote x-pac carbon;ACSR;ACXP000069;ACXP;"UPDATE products SET product_code = 'ACXP000069' WHERE product_code = 'ACSR000131';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000069';"
+ACSR000136;Crossbody X-Pac okrová;ACSR;ACXP000070;ACXP;"UPDATE products SET product_code = 'ACXP000070' WHERE product_code = 'ACSR000136';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000070';"
+ACSR000140;Pen X-pac grey;ACSR;ACXP000071;ACXP;"UPDATE products SET product_code = 'ACXP000071' WHERE product_code = 'ACSR000140';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000071';"
+ACSR000141;Pen X-pac white;ACSR;ACXP000072;ACXP;"UPDATE products SET product_code = 'ACXP000072' WHERE product_code = 'ACSR000141';";"UPDATE products SET subcom_code = 'ACXP' WHERE product_code = 'ACXP000072';"
+APPR000001;Henry Asahi khaki;APPR;BGCO000001;BGCO;"UPDATE products SET product_code = 'BGCO000001' WHERE product_code = 'APPR000001';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000001';"
+BGPK000132;Henry Bot AI Blade runner;BGPK;BGCO000002;BGCO;"UPDATE products SET product_code = 'BGCO000002' WHERE product_code = 'BGPK000132';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000002';"
+BGPK000133;Wicker black Pruša;BGPK;BGCO000003;BGCO;"UPDATE products SET product_code = 'BGCO000003' WHERE product_code = 'BGPK000133';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000003';"
+BGPK000134;Ayo canvas Direct;BGPK;BGCO000004;BGCO;"UPDATE products SET product_code = 'BGCO000004' WHERE product_code = 'BGPK000134';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000004';"
+BGPK000135;Henry black Direct;BGPK;BGCO000005;BGCO;"UPDATE products SET product_code = 'BGCO000005' WHERE product_code = 'BGPK000135';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000005';"
+BGPK000136;Noir direct;BGPK;BGCO000006;BGCO;"UPDATE products SET product_code = 'BGCO000006' WHERE product_code = 'BGPK000136';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000006';"
+BGPK000137;Ayo cordura Alteryx;BGPK;BGCO000007;BGCO;"UPDATE products SET product_code = 'BGCO000007' WHERE product_code = 'BGPK000137';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000007';"
+BGPK000138;Noir Alviso;BGPK;BGCO000008;BGCO;"UPDATE products SET product_code = 'BGCO000008' WHERE product_code = 'BGPK000138';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000008';"
+BGPK000139;Budvar;BGPK;BGCO000009;BGCO;"UPDATE products SET product_code = 'BGCO000009' WHERE product_code = 'BGPK000139';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000009';"
+BGPK000141;Webbing L Make;BGPK;BGCO000010;BGCO;"UPDATE products SET product_code = 'BGCO000010' WHERE product_code = 'BGPK000141';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000010';"
+BGPK000142;Webbing Make;BGPK;BGCO000011;BGCO;"UPDATE products SET product_code = 'BGCO000011' WHERE product_code = 'BGPK000142';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000011';"
+BGPK000155;Productboard;BGPK;BGCO000012;BGCO;"UPDATE products SET product_code = 'BGCO000012' WHERE product_code = 'BGPK000155';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000012';"
+BGPK000160;Henry black Logitech;BGPK;BGCO000013;BGCO;"UPDATE products SET product_code = 'BGCO000013' WHERE product_code = 'BGPK000160';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000013';"
+BGPK000162;Wicker Prasec;BGPK;BGCO000014;BGCO;"UPDATE products SET product_code = 'BGCO000014' WHERE product_code = 'BGPK000162';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000014';"
+BGPK000164;Arne x-pac Allwyn;BGPK;BGCO000015;BGCO;"UPDATE products SET product_code = 'BGCO000015' WHERE product_code = 'BGPK000164';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000015';"
+BGPK000169;Arne x-pac Allwyn black;BGPK;BGCO000016;BGCO;"UPDATE products SET product_code = 'BGCO000016' WHERE product_code = 'BGPK000169';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000016';"
+BGPK000170;Levo black Direct;BGPK;BGCO000017;BGCO;"UPDATE products SET product_code = 'BGCO000017' WHERE product_code = 'BGPK000170';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000017';"
+BGPK000171;Rolltop Basic Side black Direct;BGPK;BGCO000018;BGCO;"UPDATE products SET product_code = 'BGCO000018' WHERE product_code = 'BGPK000171';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000018';"
+BGPK000172;Nimrod black Direct;BGPK;BGCO000019;BGCO;"UPDATE products SET product_code = 'BGCO000019' WHERE product_code = 'BGPK000172';";"UPDATE products SET subcom_code = 'BGCO' WHERE product_code = 'BGCO000019';"
+APPR000011;Rolltop canvas baby;APPR;BGLR000001;BGLR;"UPDATE products SET product_code = 'BGLR000001' WHERE product_code = 'APPR000011';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000001';"
+APPR000013;Noir baby;APPR;BGLR000002;BGLR;"UPDATE products SET product_code = 'BGLR000002' WHERE product_code = 'APPR000013';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000002';"
+APPR000014;Ayo baby;APPR;BGLR000003;BGLR;"UPDATE products SET product_code = 'BGLR000003' WHERE product_code = 'APPR000014';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000003';"
+BGPK000001;Ayo canvas;BGPK;BGLR000004;BGLR;"UPDATE products SET product_code = 'BGLR000004' WHERE product_code = 'BGPK000001';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000004';"
+BGPK000049;Henry canvas black;BGPK;BGLR000005;BGLR;"UPDATE products SET product_code = 'BGLR000005' WHERE product_code = 'BGPK000049';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000005';"
+BGPK000050;Henry canvas ecru/nude;BGPK;BGLR000006;BGLR;"UPDATE products SET product_code = 'BGLR000006' WHERE product_code = 'BGPK000050';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000006';"
+BGPK000055;Haak;BGPK;BGLR000007;BGLR;"UPDATE products SET product_code = 'BGLR000007' WHERE product_code = 'BGPK000055';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000007';"
+BGPK000056;Noir;BGPK;BGLR000008;BGLR;"UPDATE products SET product_code = 'BGLR000008' WHERE product_code = 'BGPK000056';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000008';"
+BGPK000093;rolltop canvas yellow/nude;BGPK;BGLR000009;BGLR;"UPDATE products SET product_code = 'BGLR000009' WHERE product_code = 'BGPK000093';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000009';"
+BGPK000094;rolltop canvas magenta/nude;BGPK;BGLR000010;BGLR;"UPDATE products SET product_code = 'BGLR000010' WHERE product_code = 'BGPK000094';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000010';"
+BGPK000095;rolltop canvas khaki/nude;BGPK;BGLR000011;BGLR;"UPDATE products SET product_code = 'BGLR000011' WHERE product_code = 'BGPK000095';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000011';"
+BGPK000096;rolltop canvas black/nude;BGPK;BGLR000012;BGLR;"UPDATE products SET product_code = 'BGLR000012' WHERE product_code = 'BGPK000096';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000012';"
+BGPK000097;rolltop canvas grey/nude;BGPK;BGLR000013;BGLR;"UPDATE products SET product_code = 'BGLR000013' WHERE product_code = 'BGPK000097';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000013';"
+BGPK000098;rolltop canvas khaki/black;BGPK;BGLR000014;BGLR;"UPDATE products SET product_code = 'BGLR000014' WHERE product_code = 'BGPK000098';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000014';"
+BGPK000099;rolltop canvas magenta/black;BGPK;BGLR000015;BGLR;"UPDATE products SET product_code = 'BGLR000015' WHERE product_code = 'BGPK000099';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000015';"
+BGPK000100;rolltop canvas grey/black;BGPK;BGLR000016;BGLR;"UPDATE products SET product_code = 'BGLR000016' WHERE product_code = 'BGPK000100';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000016';"
+BGPK000101;rolltop canvas red/black;BGPK;BGLR000017;BGLR;"UPDATE products SET product_code = 'BGLR000017' WHERE product_code = 'BGPK000101';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000017';"
+BGPK000102;rolltop canvas blue/nude;BGPK;BGLR000018;BGLR;"UPDATE products SET product_code = 'BGLR000018' WHERE product_code = 'BGPK000102';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000018';"
+BGPK000103;Foxy;BGPK;BGLR000019;BGLR;"UPDATE products SET product_code = 'BGLR000019' WHERE product_code = 'BGPK000103';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000019';"
+BGPK000105;Nico;BGPK;BGLR000020;BGLR;"UPDATE products SET product_code = 'BGLR000020' WHERE product_code = 'BGPK000105';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000020';"
+BGPK000106;Purista ecru/black;BGPK;BGLR000021;BGLR;"UPDATE products SET product_code = 'BGLR000021' WHERE product_code = 'BGPK000106';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000021';"
+BGPK000107;Purista ecru/nude;BGPK;BGLR000022;BGLR;"UPDATE products SET product_code = 'BGLR000022' WHERE product_code = 'BGPK000107';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000022';"
+BGPK000112;Ayo S;BGPK;BGLR000023;BGLR;"UPDATE products SET product_code = 'BGLR000023' WHERE product_code = 'BGPK000112';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000023';"
+BGPK000156;Nimrod;BGPK;BGLR000024;BGLR;"UPDATE products SET product_code = 'BGLR000024' WHERE product_code = 'BGPK000156';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000024';"
+BGPK000158;Nimrod black;BGPK;BGLR000025;BGLR;"UPDATE products SET product_code = 'BGLR000025' WHERE product_code = 'BGPK000158';";"UPDATE products SET subcom_code = 'BGLR' WHERE product_code = 'BGLR000025';"
+BGPK000154;Slash X-Pac UX 10;BGPK;BGUX000001;BGUX;"UPDATE products SET product_code = 'BGUX000001' WHERE product_code = 'BGPK000154';";"UPDATE products SET subcom_code = 'BGUX' WHERE product_code = 'BGUX000001';"
+BGPK000173;Vader UX 10 orange;BGPK;BGUX000002;BGUX;"UPDATE products SET product_code = 'BGUX000002' WHERE product_code = 'BGPK000173';";"UPDATE products SET subcom_code = 'BGUX' WHERE product_code = 'BGUX000002';"
+BGPK000174;Vader ux10 purple;BGPK;BGUX000003;BGUX;"UPDATE products SET product_code = 'BGUX000003' WHERE product_code = 'BGPK000174';";"UPDATE products SET subcom_code = 'BGUX' WHERE product_code = 'BGUX000003';"
+BGPK000176;Slash UX 10 Black;BGPK;BGUX000004;BGUX;"UPDATE products SET product_code = 'BGUX000004' WHERE product_code = 'BGPK000176';";"UPDATE products SET subcom_code = 'BGUX' WHERE product_code = 'BGUX000004';"
+BGPK000177;Vader ux10 Black;BGPK;BGUX000005;BGUX;"UPDATE products SET product_code = 'BGUX000005' WHERE product_code = 'BGPK000177';";"UPDATE products SET subcom_code = 'BGUX' WHERE product_code = 'BGUX000005';"
+APPR000020;Scholas Purple X-Pac;APPR;BGXP000001;BGXP;"UPDATE products SET product_code = 'BGXP000001' WHERE product_code = 'APPR000020';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000001';"
+BGPK000007;Arne x-pac Black;BGPK;BGXP000002;BGXP;"UPDATE products SET product_code = 'BGXP000002' WHERE product_code = 'BGPK000007';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000002';"
+BGPK000008;Arne x-pac NTB Black;BGPK;BGXP000003;BGXP;"UPDATE products SET product_code = 'BGXP000003' WHERE product_code = 'BGPK000008';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000003';"
+BGPK000009;Arne x-pac purple;BGPK;BGXP000004;BGXP;"UPDATE products SET product_code = 'BGXP000004' WHERE product_code = 'BGPK000009';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000004';"
+BGPK000010;Arne x-pac NTB purple;BGPK;BGXP000005;BGXP;"UPDATE products SET product_code = 'BGXP000005' WHERE product_code = 'BGPK000010';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000005';"
+BGPK000011;Arne x-pac yellow;BGPK;BGXP000006;BGXP;"UPDATE products SET product_code = 'BGXP000006' WHERE product_code = 'BGPK000011';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000006';"
+BGPK000012;Arne x-pac NTB yellow;BGPK;BGXP000007;BGXP;"UPDATE products SET product_code = 'BGXP000007' WHERE product_code = 'BGPK000012';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000007';"
+BGPK000013;Arne x-pac grey;BGPK;BGXP000008;BGXP;"UPDATE products SET product_code = 'BGXP000008' WHERE product_code = 'BGPK000013';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000008';"
+BGPK000014;Arne x-pac NTB grey;BGPK;BGXP000009;BGXP;"UPDATE products SET product_code = 'BGXP000009' WHERE product_code = 'BGPK000014';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000009';"
+BGPK000015;Arne x-pac white;BGPK;BGXP000010;BGXP;"UPDATE products SET product_code = 'BGXP000010' WHERE product_code = 'BGPK000015';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000010';"
+BGPK000016;Arne x-pac NTB white;BGPK;BGXP000011;BGXP;"UPDATE products SET product_code = 'BGXP000011' WHERE product_code = 'BGPK000016';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000011';"
+BGPK000023;Wicker x-Pac black;BGPK;BGXP000012;BGXP;"UPDATE products SET product_code = 'BGXP000012' WHERE product_code = 'BGPK000023';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000012';"
+BGPK000024;Wicker x-Pac yellow;BGPK;BGXP000013;BGXP;"UPDATE products SET product_code = 'BGXP000013' WHERE product_code = 'BGPK000024';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000013';"
+BGPK000025;Wicker x-Pac purple;BGPK;BGXP000014;BGXP;"UPDATE products SET product_code = 'BGXP000014' WHERE product_code = 'BGPK000025';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000014';"
+BGPK000026;Wicker x-Pac white;BGPK;BGXP000015;BGXP;"UPDATE products SET product_code = 'BGXP000015' WHERE product_code = 'BGPK000026';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000015';"
+BGPK000034;Wicker AI x-Pac;BGPK;BGXP000016;BGXP;"UPDATE products SET product_code = 'BGXP000016' WHERE product_code = 'BGPK000034';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000016';"
+BGPK000039;Evo II Black X-Pac;BGPK;BGXP000017;BGXP;"UPDATE products SET product_code = 'BGXP000017' WHERE product_code = 'BGPK000039';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000017';"
+BGPK000040;Evo II yellow X-Pac;BGPK;BGXP000018;BGXP;"UPDATE products SET product_code = 'BGXP000018' WHERE product_code = 'BGPK000040';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000018';"
+BGPK000041;Evo II purple X-Pac;BGPK;BGXP000019;BGXP;"UPDATE products SET product_code = 'BGXP000019' WHERE product_code = 'BGPK000041';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000019';"
+BGPK000042;Evo II white X-Pac;BGPK;BGXP000020;BGXP;"UPDATE products SET product_code = 'BGXP000020' WHERE product_code = 'BGPK000042';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000020';"
+BGPK000080;Hertil x-pac black;BGPK;BGXP000021;BGXP;"UPDATE products SET product_code = 'BGXP000021' WHERE product_code = 'BGPK000080';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000021';"
+BGPK000081;Hertil x-pac yellow;BGPK;BGXP000022;BGXP;"UPDATE products SET product_code = 'BGXP000022' WHERE product_code = 'BGPK000081';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000022';"
+BGPK000082;Hertil x-pac purple;BGPK;BGXP000023;BGXP;"UPDATE products SET product_code = 'BGXP000023' WHERE product_code = 'BGPK000082';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000023';"
+BGPK000083;Hertil x-pac white;BGPK;BGXP000024;BGXP;"UPDATE products SET product_code = 'BGXP000024' WHERE product_code = 'BGPK000083';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000024';"
+BGPK000108;Rolltop X-Pac black;BGPK;BGXP000025;BGXP;"UPDATE products SET product_code = 'BGXP000025' WHERE product_code = 'BGPK000108';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000025';"
+BGPK000109;Rolltop X-Pac yellow;BGPK;BGXP000026;BGXP;"UPDATE products SET product_code = 'BGXP000026' WHERE product_code = 'BGPK000109';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000026';"
+BGPK000110;Rolltop X-Pac purple;BGPK;BGXP000027;BGXP;"UPDATE products SET product_code = 'BGXP000027' WHERE product_code = 'BGPK000110';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000027';"
+BGPK000116;Scholas Black X-Pac;BGPK;BGXP000028;BGXP;"UPDATE products SET product_code = 'BGXP000028' WHERE product_code = 'BGPK000116';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000028';"
+BGPK000121;Scholas Yellow X-Pac;BGPK;BGXP000029;BGXP;"UPDATE products SET product_code = 'BGXP000029' WHERE product_code = 'BGPK000121';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000029';"
+BGPK000126;Arne x-pac Lila;BGPK;BGXP000030;BGXP;"UPDATE products SET product_code = 'BGXP000030' WHERE product_code = 'BGPK000126';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000030';"
+BGPK000127;Arne x-pac NTB Lila;BGPK;BGXP000031;BGXP;"UPDATE products SET product_code = 'BGXP000031' WHERE product_code = 'BGPK000127';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000031';"
+BGPK000128;Arne x-pac Plum;BGPK;BGXP000032;BGXP;"UPDATE products SET product_code = 'BGXP000032' WHERE product_code = 'BGPK000128';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000032';"
+BGPK000129;Arne x-pac NTB Plum;BGPK;BGXP000033;BGXP;"UPDATE products SET product_code = 'BGXP000033' WHERE product_code = 'BGPK000129';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000033';"
+BGPK000130;Arne x-pac Limetková;BGPK;BGXP000034;BGXP;"UPDATE products SET product_code = 'BGXP000034' WHERE product_code = 'BGPK000130';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000034';"
+BGPK000131;Arne x-pac NTB Limetková;BGPK;BGXP000035;BGXP;"UPDATE products SET product_code = 'BGXP000035' WHERE product_code = 'BGPK000131';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000035';"
+BGPK000140;Evo II okrová X-Pac;BGPK;BGXP000036;BGXP;"UPDATE products SET product_code = 'BGXP000036' WHERE product_code = 'BGPK000140';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000036';"
+BGPK000143;Slash X-Pac black;BGPK;BGXP000037;BGXP;"UPDATE products SET product_code = 'BGXP000037' WHERE product_code = 'BGPK000143';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000037';"
+BGPK000144;Slash X-Pac white;BGPK;BGXP000038;BGXP;"UPDATE products SET product_code = 'BGXP000038' WHERE product_code = 'BGPK000144';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000038';"
+BGPK000145;Slash  X-Pac okrová;BGPK;BGXP000039;BGXP;"UPDATE products SET product_code = 'BGXP000039' WHERE product_code = 'BGPK000145';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000039';"
+BGPK000146;Slash X-Pac brindle;BGPK;BGXP000040;BGXP;"UPDATE products SET product_code = 'BGXP000040' WHERE product_code = 'BGPK000146';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000040';"
+BGPK000147;Slash X-Pac khaki;BGPK;BGXP000041;BGXP;"UPDATE products SET product_code = 'BGXP000041' WHERE product_code = 'BGPK000147';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000041';"
+BGPK000151;Scholas Lila X-Pac;BGPK;BGXP000042;BGXP;"UPDATE products SET product_code = 'BGXP000042' WHERE product_code = 'BGPK000151';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000042';"
+BGPK000152;Scholas Limetka X-Pac;BGPK;BGXP000043;BGXP;"UPDATE products SET product_code = 'BGXP000043' WHERE product_code = 'BGPK000152';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000043';"
+BGPK000153;Scholas Plum X-Pac;BGPK;BGXP000044;BGXP;"UPDATE products SET product_code = 'BGXP000044' WHERE product_code = 'BGPK000153';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000044';"
+BGPK000159;Slash X-Pac carbon;BGPK;BGXP000045;BGXP;"UPDATE products SET product_code = 'BGXP000045' WHERE product_code = 'BGPK000159';";"UPDATE products SET subcom_code = 'BGXP' WHERE product_code = 'BGXP000045';"
+ACSR000066;Wool blanket red;ACSR;NNNN000001;NNNN;"UPDATE products SET product_code = 'NNNN000001' WHERE product_code = 'ACSR000066';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000001';"
+ACSR000069;Notebook Carry Your Day;ACSR;NNNN000002;NNNN;"UPDATE products SET product_code = 'NNNN000002' WHERE product_code = 'ACSR000069';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000002';"
+ACSR000070;Enamel Mug;ACSR;NNNN000003;NNNN;"UPDATE products SET product_code = 'NNNN000003' WHERE product_code = 'ACSR000070';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000003';"
+APPR000003;Lambswool Fisherman Hat;APPR;NNNN000004;NNNN;"UPDATE products SET product_code = 'NNNN000004' WHERE product_code = 'APPR000003';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000004';"
+APPR000005;Braasi t-shirt B/IN;APPR;NNNN000005;NNNN;"UPDATE products SET product_code = 'NNNN000005' WHERE product_code = 'APPR000005';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000005';"
+APPR000006;Braasi t-shirt;APPR;NNNN000006;NNNN;"UPDATE products SET product_code = 'NNNN000006' WHERE product_code = 'APPR000006';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000006';"
+APPR000007;Snapback;APPR;NNNN000007;NNNN;"UPDATE products SET product_code = 'NNNN000007' WHERE product_code = 'APPR000007';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000007';"
+APPR000008;Trucker;APPR;NNNN000008;NNNN;"UPDATE products SET product_code = 'NNNN000008' WHERE product_code = 'APPR000008';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000008';"
+APPR000015;Lambswool Fisherman Hat light grey;APPR;NNNN000009;NNNN;"UPDATE products SET product_code = 'NNNN000009' WHERE product_code = 'APPR000015';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000009';"
+APPR000016;Lambswool Fisherman Hat dark grey;APPR;NNNN000010;NNNN;"UPDATE products SET product_code = 'NNNN000010' WHERE product_code = 'APPR000016';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000010';"
+APPR000017;Lambswool Fisherman Hat fosil;APPR;NNNN000011;NNNN;"UPDATE products SET product_code = 'NNNN000011' WHERE product_code = 'APPR000017';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000011';"
+APPR000018;Lambswool Fisherman Hat red;APPR;NNNN000012;NNNN;"UPDATE products SET product_code = 'NNNN000012' WHERE product_code = 'APPR000018';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000012';"
+APPR000019;Lambswool Fisherman Hat tes rose;APPR;NNNN000013;NNNN;"UPDATE products SET product_code = 'NNNN000013' WHERE product_code = 'APPR000019';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000013';"
+APPR000027;Lambswool Fisherman Hat Lavender;APPR;NNNN000014;NNNN;"UPDATE products SET product_code = 'NNNN000014' WHERE product_code = 'APPR000027';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000014';"
+APPR000028;Lambswool Fisherman Hat Ecru;APPR;NNNN000015;NNNN;"UPDATE products SET product_code = 'NNNN000015' WHERE product_code = 'APPR000028';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000015';"
+APPR000041;Braasi bikes t-shirt Modrá L;APPR;NNNN000016;NNNN;"UPDATE products SET product_code = 'NNNN000016' WHERE product_code = 'APPR000041';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000016';"
+APPR000042;Braasi bikes t-shirt black S;APPR;NNNN000017;NNNN;"UPDATE products SET product_code = 'NNNN000017' WHERE product_code = 'APPR000042';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000017';"
+APPR000043;Braasi bikes t-shirt black M;APPR;NNNN000018;NNNN;"UPDATE products SET product_code = 'NNNN000018' WHERE product_code = 'APPR000043';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000018';"
+APPR000044;Braasi bikes t-shirt black L;APPR;NNNN000019;NNNN;"UPDATE products SET product_code = 'NNNN000019' WHERE product_code = 'APPR000044';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000019';"
+APPR000045;Braasi t-shirt B/IN black XXS;APPR;NNNN000020;NNNN;"UPDATE products SET product_code = 'NNNN000020' WHERE product_code = 'APPR000045';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000020';"
+APPR000046;Braasi t-shirt B/IN black XS;APPR;NNNN000021;NNNN;"UPDATE products SET product_code = 'NNNN000021' WHERE product_code = 'APPR000046';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000021';"
+APPR000047;Braasi t-shirt B/IN black S;APPR;NNNN000022;NNNN;"UPDATE products SET product_code = 'NNNN000022' WHERE product_code = 'APPR000047';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000022';"
+APPR000048;Braasi t-shirt B/IN black M;APPR;NNNN000023;NNNN;"UPDATE products SET product_code = 'NNNN000023' WHERE product_code = 'APPR000048';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000023';"
+APPR000049;Braasi t-shirt B/IN black L;APPR;NNNN000024;NNNN;"UPDATE products SET product_code = 'NNNN000024' WHERE product_code = 'APPR000049';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000024';"
+APPR000050;Braasi t-shirt B/IN black XL;APPR;NNNN000025;NNNN;"UPDATE products SET product_code = 'NNNN000025' WHERE product_code = 'APPR000050';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000025';"
+APPR000052;Braasi t-shirt Béžová S;APPR;NNNN000026;NNNN;"UPDATE products SET product_code = 'NNNN000026' WHERE product_code = 'APPR000052';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000026';"
+APPR000054;Braasi t-shirt Béžová L;APPR;NNNN000027;NNNN;"UPDATE products SET product_code = 'NNNN000027' WHERE product_code = 'APPR000054';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000027';"
+APPR000055;Braasi t-shirt Béžová XL;APPR;NNNN000028;NNNN;"UPDATE products SET product_code = 'NNNN000028' WHERE product_code = 'APPR000055';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000028';"
+APPR000057;Braasi t-shirt black S;APPR;NNNN000029;NNNN;"UPDATE products SET product_code = 'NNNN000029' WHERE product_code = 'APPR000057';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000029';"
+APPR000059;Braasi t-shirt black L;APPR;NNNN000030;NNNN;"UPDATE products SET product_code = 'NNNN000030' WHERE product_code = 'APPR000059';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000030';"
+APPR000066;Braasi woods tricko Béžová XS;APPR;NNNN000031;NNNN;"UPDATE products SET product_code = 'NNNN000031' WHERE product_code = 'APPR000066';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000031';"
+APPR000069;Braasi woods tricko Béžová L;APPR;NNNN000032;NNNN;"UPDATE products SET product_code = 'NNNN000032' WHERE product_code = 'APPR000069';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000032';"
+APPR000070;Braasi woods tricko Béžová XL;APPR;NNNN000033;NNNN;"UPDATE products SET product_code = 'NNNN000033' WHERE product_code = 'APPR000070';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000033';"
+APPR000072;Braasi woods tricko black XS;APPR;NNNN000034;NNNN;"UPDATE products SET product_code = 'NNNN000034' WHERE product_code = 'APPR000072';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000034';"
+APPR000073;Braasi woods tricko black S;APPR;NNNN000035;NNNN;"UPDATE products SET product_code = 'NNNN000035' WHERE product_code = 'APPR000073';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000035';"
+APPR000074;Braasi woods tricko black M;APPR;NNNN000036;NNNN;"UPDATE products SET product_code = 'NNNN000036' WHERE product_code = 'APPR000074';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000036';"
+APPR000078;Braasi woods tricko ružová S;APPR;NNNN000037;NNNN;"UPDATE products SET product_code = 'NNNN000037' WHERE product_code = 'APPR000078';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000037';"
+APPR000079;Braasi woods tricko ružová M;APPR;NNNN000038;NNNN;"UPDATE products SET product_code = 'NNNN000038' WHERE product_code = 'APPR000079';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000038';"
+APPR000080;Braasi woods tricko ružová L;APPR;NNNN000039;NNNN;"UPDATE products SET product_code = 'NNNN000039' WHERE product_code = 'APPR000080';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000039';"
+APPR000081;Braasi woods tricko ružová XL;APPR;NNNN000040;NNNN;"UPDATE products SET product_code = 'NNNN000040' WHERE product_code = 'APPR000081';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000040';"
+APPR000082;Braasi woods tricko Modrá S;APPR;NNNN000041;NNNN;"UPDATE products SET product_code = 'NNNN000041' WHERE product_code = 'APPR000082';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000041';"
+APPR000085;Braasi woods tricko Fialová XS;APPR;NNNN000042;NNNN;"UPDATE products SET product_code = 'NNNN000042' WHERE product_code = 'APPR000085';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000042';"
+APPR000088;Braasi woods tricko Fialová L;APPR;NNNN000043;NNNN;"UPDATE products SET product_code = 'NNNN000043' WHERE product_code = 'APPR000088';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000043';"
+APPR000089;Braasi woods tricko Fialová XL;APPR;NNNN000044;NNNN;"UPDATE products SET product_code = 'NNNN000044' WHERE product_code = 'APPR000089';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000044';"
+APPR000092;Braasi woods mikina ružová M;APPR;NNNN000045;NNNN;"UPDATE products SET product_code = 'NNNN000045' WHERE product_code = 'APPR000092';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000045';"
+APPR000093;Braasi woods mikina ružová L;APPR;NNNN000046;NNNN;"UPDATE products SET product_code = 'NNNN000046' WHERE product_code = 'APPR000093';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000046';"
+APPR000096;Braasi woods mikina black M;APPR;NNNN000047;NNNN;"UPDATE products SET product_code = 'NNNN000047' WHERE product_code = 'APPR000096';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000047';"
+APPR000097;Braasi woods mikina black L;APPR;NNNN000048;NNNN;"UPDATE products SET product_code = 'NNNN000048' WHERE product_code = 'APPR000097';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000048';"
+APPR000098;Braasi woods mikina béžová XS;APPR;NNNN000049;NNNN;"UPDATE products SET product_code = 'NNNN000049' WHERE product_code = 'APPR000098';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000049';"
+APPR000101;Braasi woods mikina béžová L;APPR;NNNN000050;NNNN;"UPDATE products SET product_code = 'NNNN000050' WHERE product_code = 'APPR000101';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000050';"
+APPR000103;Braasi woods mikina light blue S;APPR;NNNN000051;NNNN;"UPDATE products SET product_code = 'NNNN000051' WHERE product_code = 'APPR000103';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000051';"
+APPR000105;Braasi woods mikina light blue L;APPR;NNNN000052;NNNN;"UPDATE products SET product_code = 'NNNN000052' WHERE product_code = 'APPR000105';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000052';"
+APPR000112;Braasi mikina hoody béžová M;APPR;NNNN000053;NNNN;"UPDATE products SET product_code = 'NNNN000053' WHERE product_code = 'APPR000112';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000053';"
+APPR000117;Braasi mikina ružová M;APPR;NNNN000054;NNNN;"UPDATE products SET product_code = 'NNNN000054' WHERE product_code = 'APPR000117';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000054';"
+APPR000118;Braasi mikina ružová L;APPR;NNNN000055;NNNN;"UPDATE products SET product_code = 'NNNN000055' WHERE product_code = 'APPR000118';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000055';"
+APPR000121;Braasi mikina black S;APPR;NNNN000056;NNNN;"UPDATE products SET product_code = 'NNNN000056' WHERE product_code = 'APPR000121';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000056';"
+APPR000122;Braasi mikina black M;APPR;NNNN000057;NNNN;"UPDATE products SET product_code = 'NNNN000057' WHERE product_code = 'APPR000122';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000057';"
+APPR000127;Braasi mikina béžová M;APPR;NNNN000058;NNNN;"UPDATE products SET product_code = 'NNNN000058' WHERE product_code = 'APPR000127';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000058';"
+APPR000130;Braasi woods tricko Béžová XXS;APPR;NNNN000059;NNNN;"UPDATE products SET product_code = 'NNNN000059' WHERE product_code = 'APPR000130';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000059';"
+APPR000131;Braasi woods tricko Modrá XS;APPR;NNNN000060;NNNN;"UPDATE products SET product_code = 'NNNN000060' WHERE product_code = 'APPR000131';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000060';"
+APPR000132;Braasi woods mikina dark blue L;APPR;NNNN000061;NNNN;"UPDATE products SET product_code = 'NNNN000061' WHERE product_code = 'APPR000132';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000061';"
+APPR000138;Merino Hat dark grey;APPR;NNNN000062;NNNN;"UPDATE products SET product_code = 'NNNN000062' WHERE product_code = 'APPR000138';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000062';"
+APPR000139;Merino Hat dark orange;APPR;NNNN000063;NNNN;"UPDATE products SET product_code = 'NNNN000063' WHERE product_code = 'APPR000139';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000063';"
+APPR000140;Merino Hat dark green;APPR;NNNN000064;NNNN;"UPDATE products SET product_code = 'NNNN000064' WHERE product_code = 'APPR000140';";"UPDATE products SET subcom_code = 'NNNN' WHERE product_code = 'NNNN000064';"
+ACSR000007;Canvas bag black;ACSR;;;;
+ACSR000008;Canvas bag ecru;ACSR;;;;
+ACSR000009;Cosmetic bag men black;ACSR;;;;
+ACSR000010;Cosmetic bag men khaki;ACSR;;;;
+ACSR000011;crossbody black;ACSR;;;;
+ACSR000012;crossbody dark grey;ACSR;;;;
+ACSR000013;crossbody navy;ACSR;;;;
+ACSR000014;crossbody khaki;ACSR;;;;
+ACSR000015;crossbody yellow;ACSR;;;;
+ACSR000016;Crossbody light grey;ACSR;;;;
+ACSR000017;crossbody tan;ACSR;;;;
+ACSR000018;Taška;ACSR;;;;
+ACSR000019;Georgina cerná/šedá;ACSR;;;;
+ACSR000020;Georgina cerná/zárive oranžová;ACSR;;;;
+ACSR000021;Georgina bílá/žlutá;ACSR;;;;
+ACSR000022;Georgina bílá/oranžová;ACSR;;;;
+ACSR000023;Georgina khaki/šedá;ACSR;;;;
+ACSR000024;Georgina khaki/oranžová;ACSR;;;;
+ACSR000025;Pouche cordura black;ACSR;;;;
+ACSR000026;Pouche cordura khaki;ACSR;;;;
+ACSR000027;Pouche cordura purple;ACSR;;;;
+ACSR000034;Sacoche parachute black;ACSR;;;;
+ACSR000035;Sacoche parachute khaki;ACSR;;;;
+ACSR000042;Cargo bag black;ACSR;;;;
+ACSR000043;Cargo bag khaki;ACSR;;;;
+ACSR000044;Handlebar bag cordura khaki;ACSR;;;;
+ACSR000048;Chest Buckle Closing;ACSR;;;;
+ACSR000049;Bederní pás S;ACSR;;;;
+ACSR000050;Bederní pás M;ACSR;;;;
+ACSR000076;Držák na vodu Star of Davidson;ACSR;;;;
+ACSR000077;Kpz Black X-Pac Star of Davidson;ACSR;;;;
+ACSR000078;Taska Star of Davidson;ACSR;;;;
+ACSR000079;Popruh Star of Davidson;ACSR;;;;
+ACSR000083;Wool blanket blue;ACSR;;;;
+ACSR000084;Georgina cerná/modrá;ACSR;;;;
+ACSR000092;Notebook sleeve Black X-Pac 16' suchý zip;ACSR;;;;
+ACSR000093;Notebook sleeve Yellow X-Pac 16';ACSR;;;;
+ACSR000094;Notebook sleeve Yellow X-Pac 16' suchý zip;ACSR;;;;
+ACSR000095;Notebook sleeve Purple X-Pac 16';ACSR;;;;
+ACSR000096;Notebook sleeve Purple X-Pac 16' suchý zip;ACSR;;;;
+ACSR000098;Sling black;ACSR;;;;
+ACSR000116;Sling x-pac brindle;ACSR;;;;
+ACSR000133;Taška Japonsko L;ACSR;;;;
+ACSR000135;Taška Japonsko single sít;ACSR;;;;
+ACSR000137;Cosmetic pen X-pac natural;ACSR;;;;
+ACSR000138;Cosmetic pen X-pac khaki;ACSR;;;;
+ACSR000144;snackbag black;ACSR;;;;
+ACSR000145;Pluma black;ACSR;;;;
+ACSR000146;Cabine carry organizér file;ACSR;;;;
+ACSR000147;Cabine carry organizér cube;ACSR;;;;
+ACSR000148;Pluma black/white;ACSR;;;;
+ACSR000151;Taška Japonsko cross M;ACSR;;;;
+ACSR000155;Pluma ripstop black;ACSR;;;;
+ACSR000156;Pluma ripstop beige;ACSR;;;;
+APPR000002;Anorak;APPR;;;;
+APPR000004;Tricko z padákoviny;APPR;;;;
+APPR000009;Adjustable;APPR;;;;
+APPR000010;Levo baby;APPR;;;;
+APPR000012;Rolltop cordura baby;APPR;;;;
+APPR000021;Cargo triko black S;APPR;;;;
+APPR000022;Cargo triko black M;APPR;;;;
+APPR000023;Cargo triko black L;APPR;;;;
+APPR000024;Cargo triko white S;APPR;;;;
+APPR000025;Cargo triko white M;APPR;;;;
+APPR000026;Cargo triko white L;APPR;;;;
+APPR000029;Anorak white S;APPR;;;;
+APPR000030;Anorak white M;APPR;;;;
+APPR000031;Anorak white L;APPR;;;;
+APPR000032;Anorak white XL;APPR;;;;
+APPR000033;Anorak white XXL;APPR;;;;
+APPR000034;Lnené tricko black S;APPR;;;;
+APPR000035;Lnené tricko black M;APPR;;;;
+APPR000036;Lnené tricko black L;APPR;;;;
+APPR000037;Lnené tricko black XL;APPR;;;;
+APPR000038;Lnené tricko black XXL;APPR;;;;
+APPR000039;Braasi bikes t-shirt Modrá S;APPR;;;;
+APPR000040;Braasi bikes t-shirt Modrá M;APPR;;;;
+APPR000051;Braasi t-shirt Béžová XS;APPR;;;;
+APPR000053;Braasi t-shirt Béžová M;APPR;;;;
+APPR000056;Braasi t-shirt black XS;APPR;;;;
+APPR000058;Braasi t-shirt black M;APPR;;;;
+APPR000060;Braasi t-shirt black XL ;APPR;;;;
+APPR000061;Anorak black S;APPR;;;;
+APPR000062;Anorak black M;APPR;;;;
+APPR000063;Anorak black L;APPR;;;;
+APPR000064;Anorak black XL;APPR;;;;
+APPR000065;Anorak black XXL;APPR;;;;
+APPR000067;Braasi woods tricko Béžová S;APPR;;;;
+APPR000068;Braasi woods tricko Béžová M;APPR;;;;
+APPR000071;Braasi woods tricko Béžová XXXL;APPR;;;;
+APPR000075;Braasi woods tricko black L;APPR;;;;
+APPR000076;Braasi woods tricko black XL;APPR;;;;
+APPR000077;Braasi woods tricko ružová XS;APPR;;;;
+APPR000083;Braasi woods tricko Modrá M;APPR;;;;
+APPR000084;Braasi woods tricko Modrá L;APPR;;;;
+APPR000086;Braasi woods tricko Fialová S;APPR;;;;
+APPR000087;Braasi woods tricko Fialová M;APPR;;;;
+APPR000090;Braasi woods mikina ružová XS;APPR;;;;
+APPR000091;Braasi woods mikina ružová S;APPR;;;;
+APPR000094;Braasi woods mikina black XS;APPR;;;;
+APPR000095;Braasi woods mikina black S;APPR;;;;
+APPR000099;Braasi woods mikina béžová S;APPR;;;;
+APPR000100;Braasi woods mikina béžová M;APPR;;;;
+APPR000102;Braasi woods mikina light blue XS;APPR;;;;
+APPR000104;Braasi woods mikina light blue M;APPR;;;;
+APPR000106;Braasi woods mikina dark blue XS;APPR;;;;
+APPR000107;Braasi woods mikina dark blue S;APPR;;;;
+APPR000108;Braasi woods mikina dark blue M;APPR;;;;
+APPR000109;Braasi woods mikinadark blue L;APPR;;;;
+APPR000110;Braasi mikina hoody béžová XS;APPR;;;;
+APPR000111;Braasi mikina hoody béžová S;APPR;;;;
+APPR000113;Braasi mikina hoody béžová L;APPR;;;;
+APPR000114;Braasi mikina hoody béžová XL;APPR;;;;
+APPR000115;Braasi mikina ružová XS;APPR;;;;
+APPR000116;Braasi mikina ružová S;APPR;;;;
+APPR000119;Braasi mikina ružová XL;APPR;;;;
+APPR000120;Braasi mikina black XS;APPR;;;;
+APPR000123;Braasi mikina black L;APPR;;;;
+APPR000124;Braasi mikina black XL;APPR;;;;
+APPR000125;Braasi mikina béžová XS;APPR;;;;
+APPR000126;Braasi mikina béžová S;APPR;;;;
+APPR000128;Braasi mikina béžová L;APPR;;;;
+APPR000129;Braasi mikina béžová XL;APPR;;;;
+APPR000133;Palelole tricko S;APPR;;;;
+APPR000134;Detské tricko 9-11;APPR;;;;
+APPR000135;Detské tricko 7-8;APPR;;;;
+APPR000136;Industry tricko S;APPR;;;;
+APPR000137;Industry tricko M;APPR;;;;
+BGPK000002;Ayo cordura black;BGPK;;;;
+BGPK000003;Ayo cordura grey/black;BGPK;;;;
+BGPK000004;Ayo cordura navy/black;BGPK;;;;
+BGPK000005;Ayo cordura tan/black;BGPK;;;;
+BGPK000006;Ayo cordura khaki/black;BGPK;;;;
+BGPK000017;Arne Cordura Black;BGPK;;;;
+BGPK000018;Rolltop Basic black;BGPK;;;;
+BGPK000019;Rolltop Basic grey;BGPK;;;;
+BGPK000020;Rolltop Basic Side black;BGPK;;;;
+BGPK000021;Rolltop Basic Side Grey;BGPK;;;;
+BGPK000022;Wicker black svetla;BGPK;;;;
+BGPK000027;Wicker black;BGPK;;;;
+BGPK000028;Wicker Dark grey;BGPK;;;;
+BGPK000029;Wicker orange;BGPK;;;;
+BGPK000030;Wicker tan;BGPK;;;;
+BGPK000031;Wicker navy/black;BGPK;;;;
+BGPK000032;Wicker khaki;BGPK;;;;
+BGPK000033;Wicker Navy blue;BGPK;;;;
+BGPK000035;Evo II black;BGPK;;;;
+BGPK000036;Evo II khaki;BGPK;;;;
+BGPK000037;Evo II tan;BGPK;;;;
+BGPK000038;Evo II navy;BGPK;;;;
+BGPK000043;Henry black;BGPK;;;;
+BGPK000044;Henry dark grey;BGPK;;;;
+BGPK000045;Henry tan;BGPK;;;;
+BGPK000046;Henry orange;BGPK;;;;
+BGPK000047;Henry khaki;BGPK;;;;
+BGPK000048;Henry black svetla;BGPK;;;;
+BGPK000051;Klopista black;BGPK;;;;
+BGPK000052;Klopista khaki;BGPK;;;;
+BGPK000053;Roger black;BGPK;;;;
+BGPK000054;Roger khaki;BGPK;;;;
+BGPK000057;Rolltop cordura tan/red;BGPK;;;;
+BGPK000058;Rolltop cordura tan/black;BGPK;;;;
+BGPK000059;Rolltop cordura tan/khaki;BGPK;;;;
+BGPK000060;Rolltop cordura tan/navy;BGPK;;;;
+BGPK000061;Rolltop cordura navy/red;BGPK;;;;
+BGPK000062;Rolltop cordura navy/black;BGPK;;;;
+BGPK000063;Rolltop cordura blue/orange;BGPK;;;;
+BGPK000064;Rolltop cordura orange/navy;BGPK;;;;
+BGPK000065;Rolltop cordura red/navy;BGPK;;;;
+BGPK000066;Rolltop cordura yellow/black;BGPK;;;;
+BGPK000067;Hanna;BGPK;;;;
+BGPK000068;webbing tan;BGPK;;;;
+BGPK000069;webbing navy;BGPK;;;;
+BGPK000070;webbing grey;BGPK;;;;
+BGPK000071;webbing dark grey;BGPK;;;;
+BGPK000072;webbing khaki;BGPK;;;;
+BGPK000073;webbing orange;BGPK;;;;
+BGPK000074;webbing black;BGPK;;;;
+BGPK000075;webbing white;BGPK;;;;
+BGPK000076;webbing khaki/orange;BGPK;;;;
+BGPK000077;Hertil black;BGPK;;;;
+BGPK000078;Hertil navy;BGPK;;;;
+BGPK000079;Hertil khaki;BGPK;;;;
+BGPK000084;Kira black;BGPK;;;;
+BGPK000085;Kira khaki;BGPK;;;;
+BGPK000086;Kira orange;BGPK;;;;
+BGPK000087;Kira navy;BGPK;;;;
+BGPK000088;Kira dark grey;BGPK;;;;
+BGPK000089;Levo black;BGPK;;;;
+BGPK000090;Levo dark grey;BGPK;;;;
+BGPK000091;Levo khaki;BGPK;;;;
+BGPK000092;Levo navy;BGPK;;;;
+BGPK000104;Mika black;BGPK;;;;
+BGPK000111;Henry Bot AI;BGPK;;;;
+BGPK000113;Wicker AI;BGPK;;;;
+BGPK000114;Mika navy;BGPK;;;;
+BGPK000115;Mika white;BGPK;;;;
+BGPK000117;Webbing L;BGPK;;;;
+BGPK000118;Rolltop cordura Black/khaki;BGPK;;;;
+BGPK000119;Rolltop cordura khaki/black;BGPK;;;;
+BGPK000120;Rolltop cordura blue/black;BGPK;;;;
+BGPK000122;Mika khaki;BGPK;;;;
+BGPK000123;Mika silver;BGPK;;;;
+BGPK000124;Yuko black;BGPK;;;;
+BGPK000125;Yuko tan/khaki;BGPK;;;;
+BGPK000148;Wicker x-Pac lila;BGPK;;;;
+BGPK000149;Wicker x-Pac limetka;BGPK;;;;
+BGPK000150;Wicker x-Pac plum;BGPK;;;;
+BGPK000157;Hanz;BGPK;;;;
+BGPK000161;Vader;BGPK;;;;
+BGPK000163;Nukka;BGPK;;;;
+BGPK000165;Henry black T-mobile;BGPK;;;;
+BGPK000166;CabineCarry;BGPK;;;;
+BGPK000167;Metrocarry;BGPK;;;;
+BGPK000168;Nukka orange;BGPK;;;;
+BGPK000175;Arne Bucheck;BGPK;;;;
+BGPK000178;CabineCarry Grey;BGPK;;;;
